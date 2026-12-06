@@ -1,16 +1,16 @@
 {
- "updatedAt": 1796573032,
- "updatedAtText": "2026-12-07 00:03:52",
+ "updatedAt": 1796598171,
+ "updatedAtText": "2026-12-07 07:02:51",
  "generator": "hd_maintain.py",
  "ch": {
   "1": [
-   "http://183.129.255.66:8480/hls/1/index.m3u8",
    "http://36.110.54.118:866/hls/1/index.m3u8",
+   "http://183.129.255.66:8480/hls/1/index.m3u8",
    "http://183.129.255.66:8480/hls/1/index.m3u8"
   ],
   "2": [
-   "http://183.129.255.66:8480/hls/2/index.m3u8",
    "http://36.110.54.118:866/hls/2/index.m3u8",
+   "http://183.129.255.66:8480/hls/2/index.m3u8",
    "http://183.129.255.66:8480/hls/2/index.m3u8"
   ],
   "3": [
@@ -19,8 +19,8 @@
    "http://183.129.255.66:8480/hls/3/index.m3u8"
   ],
   "4": [
-   "http://36.110.54.118:866/hls/4/index.m3u8",
    "http://183.129.255.66:8480/hls/4/index.m3u8",
+   "http://36.110.54.118:866/hls/4/index.m3u8",
    "http://183.129.255.66:8480/hls/4/index.m3u8"
   ],
   "5": [
@@ -34,13 +34,13 @@
    "http://183.129.255.66:8480/hls/6/index.m3u8"
   ],
   "7": [
-   "http://36.110.54.118:866/hls/6/index.m3u8",
    "http://183.129.255.66:8480/hls/7/index.m3u8",
+   "http://36.110.54.118:866/hls/6/index.m3u8",
    "http://183.129.255.66:8480/hls/7/index.m3u8"
   ],
   "8": [
-   "http://36.110.54.118:866/hls/8/index.m3u8",
    "http://36.110.54.118:866/hls/7/index.m3u8",
+   "http://36.110.54.118:866/hls/8/index.m3u8",
    "http://183.129.255.66:8480/hls/8/index.m3u8"
   ],
   "9": [
@@ -64,9 +64,9 @@
    "http://183.129.255.66:8480/hls/12/index.m3u8"
   ],
   "13": [
-   "http://183.129.255.66:8480/hls/13/index.m3u8",
    "http://36.110.54.118:866/hls/13/index.m3u8",
-   "http://36.110.54.118:866/hls/11/index.m3u8"
+   "http://36.110.54.118:866/hls/11/index.m3u8",
+   "http://183.129.255.66:8480/hls/13/index.m3u8"
   ],
   "14": [
    "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
@@ -74,8 +74,8 @@
    "http://183.129.255.66:8480/hls/14/index.m3u8"
   ],
   "15": [
-   "http://183.129.255.66:8480/hls/15/index.m3u8",
    "http://36.110.54.118:866/hls/12/index.m3u8",
+   "http://183.129.255.66:8480/hls/15/index.m3u8",
    "http://183.129.255.66:8480/hls/15/index.m3u8"
   ],
   "16": [
