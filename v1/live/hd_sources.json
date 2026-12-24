@@ -1,6 +1,6 @@
 {
- "updatedAt": 1798075933,
- "updatedAtText": "2026-12-24 09:32:13",
+ "updatedAt": 1798101196,
+ "updatedAtText": "2026-12-24 16:33:16",
  "generator": "hd_maintain.py",
  "ch": {
   "1": [
@@ -14,14 +14,14 @@
    "http://183.129.255.66:8480/hls/2/index.m3u8"
   ],
   "3": [
-   "http://183.129.255.66:8480/hls/3/index.m3u8",
    "http://112.92.129.95:9898/hls/20/index.m3u8",
+   "http://183.129.255.66:8480/hls/3/index.m3u8",
    "http://183.129.255.66:8480/hls/3/index.m3u8"
   ],
   "4": [
-   "http://112.92.129.95:9898/hls/21/index.m3u8",
    "http://183.129.255.66:8480/hls/4/index.m3u8",
-   "http://36.110.54.118:866/hls/4/index.m3u8"
+   "http://112.92.129.95:9898/hls/21/index.m3u8",
+   "http://183.129.255.66:8480/hls/4/index.m3u8"
   ],
   "5": [
    "http://112.92.129.95:9898/hls/22/index.m3u8",
@@ -29,8 +29,8 @@
    "http://183.129.255.66:8480/hls/5/index.m3u8"
   ],
   "6": [
-   "http://183.129.255.66:8480/hls/6/index.m3u8",
    "http://112.92.129.95:9898/hls/23/index.m3u8",
+   "http://183.129.255.66:8480/hls/6/index.m3u8",
    "http://183.129.255.66:8480/hls/6/index.m3u8"
   ],
   "7": [
@@ -40,18 +40,18 @@
   ],
   "8": [
    "http://112.92.129.95:9898/hls/25/index.m3u8",
-   "http://36.110.54.118:866/hls/7/index.m3u8",
-   "http://36.110.54.118:866/hls/8/index.m3u8"
+   "http://183.129.255.66:8480/hls/8/index.m3u8",
+   "http://183.129.255.66:8480/hls/8/index.m3u8"
   ],
   "9": [
+   "http://112.92.129.95:9898/hls/26/index.m3u8",
    "http://183.129.255.66:8480/hls/9/index.m3u8",
-   "http://36.110.54.118:866/hls/8/index.m3u8",
-   "http://112.92.129.95:9898/hls/26/index.m3u8"
+   "http://112.46.85.60:8009/hls/8/index.m3u8"
   ],
   "10": [
-   "http://36.110.54.118:866/hls/10/index.m3u8",
    "http://183.129.255.66:8480/hls/10/index.m3u8",
-   "http://112.92.129.95:9898/hls/27/index.m3u8"
+   "http://112.92.129.95:9898/hls/27/index.m3u8",
+   "http://183.129.255.66:8480/hls/10/index.m3u8"
   ],
   "11": [
    "http://183.129.255.66:8480/hls/11/index.m3u8",
@@ -61,22 +61,22 @@
   "12": [
    "http://183.129.255.66:8480/hls/12/index.m3u8",
    "http://112.92.129.95:9898/hls/29/index.m3u8",
-   "http://36.110.54.118:866/hls/12/index.m3u8"
+   "http://183.129.255.66:8480/hls/12/index.m3u8"
   ],
   "13": [
-   "http://183.129.255.66:8480/hls/13/index.m3u8",
    "http://112.92.129.95:9898/hls/30/index.m3u8",
+   "http://183.129.255.66:8480/hls/13/index.m3u8",
    "http://183.129.255.66:8480/hls/13/index.m3u8"
   ],
   "14": [
    "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-   "http://183.129.255.66:8480/hls/14/index.m3u8",
-   "http://112.92.129.95:9898/hls/31/index.m3u8"
+   "http://112.92.129.95:9898/hls/31/index.m3u8",
+   "http://183.129.255.66:8480/hls/14/index.m3u8"
   ],
   "15": [
    "http://112.92.129.95:9898/hls/32/index.m3u8",
-   "http://36.110.54.118:866/hls/12/index.m3u8",
-   "http://183.129.255.66:8480/hls/15/index.m3u8"
+   "http://183.129.255.66:8480/hls/15/index.m3u8",
+   "http://61.136.172.236:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0"
   ],
   "16": [
    "http://112.92.129.95:9898/hls/33/index.m3u8",
